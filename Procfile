@@ -1,1 +1,1 @@
-worker: python mma_buttons.py
+worker: python3 mma_buttons.py
